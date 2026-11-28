@@ -1,4 +1,19 @@
-package com.example.myapplication
+
+open class Produit(
+    var numero: Int,
+    var libelle: String,
+    var poids: Double,
+    var prix: Double
+) {
+
+    open fun afficher() {
+        println("Numero : $numero, Libelle : $libelle, Poids : $poids, Prix : $prix")
+    }
+
+    fun getPrice(): Double {
+        return prix
+    }
+}
 open class Produit(val numero: Int, val libelle: String, val poids: Double, val prix: Double) {
     open fun afficher() {
         println("$numero, $libelle, $poids, $prix")
