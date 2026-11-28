@@ -1,0 +1,3 @@
+val score = 10
+score = score + 5
+println("Score: $score")
